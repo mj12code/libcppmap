@@ -151,14 +151,25 @@ cmake --build . --config Debug --target all
 ./test/cppmap_test
 ```
 
-Create a Debian package from the build directory:
+<details>
+<summary>Debian package</summary>
+
+From the build directory, create a Debian package and install it. The headers are installed to `/usr/include/cppmap`.
 
 ```sh
 cpack -G DEB
+sudo apt install ./libcppmap_1.0_amd64.deb
 ```
 
-Install from the build directory:
+</details>
+
+<details>
+<summary>Install from the build directory</summary>
+
+Install the headers to `/usr/include/cppmap`, the same location as the Debian package:
 
 ```sh
-cmake --install . --config Debug --prefix "/usr/local"
+cmake --install . --config Debug --prefix "/usr"
 ```
+
+</details>
