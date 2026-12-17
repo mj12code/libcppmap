@@ -1,6 +1,7 @@
 # cppmap
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+![README made with AI](https://img.shields.io/badge/README-made%20with%20AI-blue.svg)
 
 This idea is adapted from [cppack](https://github.com/mikeloomisgg/cppack) by mikeloomisgg. This library maps JSON, but the same idea can map a database table as well.
 
