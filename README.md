@@ -1,5 +1,7 @@
 # cppmap
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 This idea is adapted from [cppack](https://github.com/mikeloomisgg/cppack) by mikeloomisgg. This library maps JSON, but the same idea can map a database table as well.
 
 The heart of this idea is a C++17 fold expression. `bind()` passes its arguments to one call, and the fold walks the pack: `&&` for `deserialize`, and the comma operator for `serialize`.
